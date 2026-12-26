@@ -1,0 +1,7 @@
+.sefw-form { display: grid; gap: 1rem; max-width: 32rem; }
+.sefw-form label { display: grid; gap: 0.35rem; }
+.sefw-form input,
+.sefw-form textarea { box-sizing: border-box; width: 100%; padding: 0.65rem; font: inherit; border: 1px solid #8a8a8a; border-radius: 6px; }
+.sefw-form button { padding: 0.8rem 1.2rem; font: inherit; font-weight: 600; color: #fff; background: #0b7a4b; border: 0; border-radius: 6px; cursor: pointer; }
+.sefw-form button:hover,
+.sefw-form button:focus-visible { background: #075e39; }
